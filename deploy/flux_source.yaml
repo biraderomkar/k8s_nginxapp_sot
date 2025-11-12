@@ -8,5 +8,5 @@ spec:
   interval: 30s
   ref:
     branch: main
-  url: https://github.com/biraderomkar/k8s_nginxapp_sot.git
+  url: https://github.com/redhatcluster77/k8s_nginxapp_sot.git
 
