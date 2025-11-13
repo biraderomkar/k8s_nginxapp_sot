@@ -1,5 +1,5 @@
 # Account used by fluxcd to communicate with SOT.
-export GITHUB_USER=biraderomkar
+export GITHUB_USER=redhatcluster77
 
 export GITHUB_TOKEN=""
 
@@ -14,7 +14,7 @@ flux bootstrap github \
 
 # Define source SOT
 flux create source git k8s_nginxapp_sot \
- --url=https://github.com/biraderomkar/k8s_nginxapp_sot.git \
+ --url=https://github.com/redhatcluster77/k8s_nginxapp_sot.git \
  --branch=main \
  --interval=30s \
  --export > ./deploy/flux_source.yaml
