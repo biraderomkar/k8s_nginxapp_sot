@@ -11,5 +11,5 @@ spec:
   wait: true
   sourceRef:
     kind: GitRepository
-    name: k8snginxappsot
+    name: k8s_nginxapp_sot
 
